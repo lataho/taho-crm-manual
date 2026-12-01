@@ -2,7 +2,7 @@
 title: Contacts and Cases
 type: docs
 prev: /getting-started
-next: /
+next: tenants
 toc: true
 weight: 2
 sidebar:

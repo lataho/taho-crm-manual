@@ -14,13 +14,13 @@ evidence activities allows us to report to LAHD accurately. It also helps us
 help the tenant, because the evidence log can be used when you are helping the
 tenant write a demand letter and file a complaint with LAHD.
 
-### How to log evidence
+## How to log evidence
 
 From the tenant's case page, click the **Log Activity** button, then, under **General activities**, click **Log Evidence**.
 
 ![log-evidence](/img/log-evidence.jpg)
 
-### When to log evidence
+## When to log evidence
 
 Any time that you are learning about harassment experienced by the tenant, you should create a Log Evidence activity.
 
