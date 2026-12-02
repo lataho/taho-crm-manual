@@ -1,5 +1,5 @@
 ---
-title: Activities
+title: Case Activities
 type: docs
 prev: /getting-started
 next: /

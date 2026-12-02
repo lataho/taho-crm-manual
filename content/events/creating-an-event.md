@@ -1,5 +1,5 @@
 ---
-title: Creating an event
+title: Creating events
 type: docs
 weight: 2
 prev: creating-an-event

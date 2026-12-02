@@ -1,5 +1,5 @@
 ---
-title: Managing a case (coming soon)
+title: Managig a case
 type: docs
 weight: 4
 prev: create-case

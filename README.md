@@ -15,5 +15,5 @@ Hextra
 ## Convert png to jpg
 
 ```sh
-kdir -p jpg && magick mogrify -format jpg -path jpg -resize '600x>' -background white -alpha remove -alpha off -quality 85 *.png
+mkdir -p jpg && magick mogrify -format jpg -path jpg -resize '600x>' -background white -alpha remove -alpha off -quality 85 *.png
 ```
