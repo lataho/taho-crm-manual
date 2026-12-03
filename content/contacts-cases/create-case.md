@@ -1,7 +1,7 @@
 ---
 title: Creating a case
 type: docs
-weight: 3
+weight: 2
 prev: tenants
 next: case-detail
 ---

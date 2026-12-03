@@ -1,7 +1,7 @@
 ---
 title: Buildings
 type: docs
-weight: 5
+weight: 20
 prev: case-detail
 next: /
 ---
