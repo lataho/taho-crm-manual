@@ -6,6 +6,8 @@ prev: /contacts-cases
 next: create-case
 ---
 
+{{< youtube MZXGf1oDvOg >}}
+
 ## Viewing Tenants
 
 The most important "contact in the TAHO CRM is the tenant. When

@@ -6,6 +6,8 @@ prev: creating-an-event
 next: registration-page
 ---
 
+{{< youtube KmP46_tb3Co >}}
+
 Follow these steps to create a new TAHO workshop.
 
 {{% steps %}}

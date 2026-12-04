@@ -6,6 +6,8 @@ prev: /
 next: dashboard-setup
 ---
 
+{{< youtube m8ZocX7R-vY >}}
+
 ## Reaching the TAHO CRM
 
 Reach the TAHO CRM at <https://crm.lataho.org/civicrm>

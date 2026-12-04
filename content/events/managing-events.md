@@ -6,6 +6,8 @@ prev: /events
 next: creating-an-event
 ---
 
+{{< youtube KmP46_tb3Co >}}
+
 You can view all past and upcoming TAHO events by going to the [TAHO Workshops page](https://crm.lataho.org/civicrm/search/tahoWorkshops).
 
 You can also navigate to the page by going to **Events > TAHO Workshops**.

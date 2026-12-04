@@ -6,6 +6,8 @@ prev: accessing-crm
 next: cases
 ---
 
+{{< youtube GIf7BsADv3w >}}
+
 ## CiviCRM Dashboard
 
 When you first log into CiviCRM, your home screen will look like this:

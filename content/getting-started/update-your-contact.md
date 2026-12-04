@@ -6,6 +6,8 @@ prev: dashboard-setup
 next: /contacts-cases/tenants
 ---
 
+{{< youtube lIMaGlmmq3M >}}
+
 ## Updating Your Contact Information
 
 The first time you log into the TAHO CRM, you should visit the contact profile
