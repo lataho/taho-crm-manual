@@ -5,6 +5,10 @@ toc: false
 next: /getting-started
 ---
 
+This is the user guide to the TAHO CRM.
+
+Some of the articles have videos. To watch the videos on their own as a playlist, go to [here](https://www.youtube.com/watch?v=m8ZocX7R-vY&list=PLdoUo7qAcx6Q).
+
 <!-- markdownlint-disable MD034 -->
 
 {{< cards cols="1">}}
